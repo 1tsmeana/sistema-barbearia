@@ -1,0 +1,20 @@
+
+========================================
+          BARBEARIA IMPERIAL
+          RECIBO DE PAGAMENTO
+========================================
+Data de Emissão: 20/06/2026 07:36:22
+
+Cliente: Felipe Andrade Costa
+CPF: 606.606.606-60
+Profissional: Diego Santos
+Serviço: Sobrancelha
+Data/Hora Agendada: 18/06/2026 às 17:00
+
+Forma de Pagamento: PIX
+Desconto Aplicado: R$ 0.00
+Valor Total Pago: R$ 20.00
+
+========================================
+Obrigado pela preferência! Volte sempre!
+========================================

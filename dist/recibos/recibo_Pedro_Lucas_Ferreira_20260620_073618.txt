@@ -1,0 +1,20 @@
+
+========================================
+          BARBEARIA IMPERIAL
+          RECIBO DE PAGAMENTO
+========================================
+Data de Emissão: 20/06/2026 07:36:18
+
+Cliente: Pedro Lucas Ferreira
+CPF: 505.505.505-50
+Profissional: Marcos Silva
+Serviço: Corte Masculino
+Data/Hora Agendada: 18/06/2026 às 15:30
+
+Forma de Pagamento: Cartão de Crédito
+Desconto Aplicado: R$ 0.00
+Valor Total Pago: R$ 45.00
+
+========================================
+Obrigado pela preferência! Volte sempre!
+========================================

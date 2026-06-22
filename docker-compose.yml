@@ -1,0 +1,11 @@
+services:
+  barbearia:
+    build: .
+    container_name: barbearia_imperial_rad
+    volumes:
+      - .:/app
+    environment:
+      - DISPLAY=${DISPLAY}
+    network_mode: host
+    stdin_open: true
+    tty: true
