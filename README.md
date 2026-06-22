@@ -1,4 +1,4 @@
-# 💈 Barbearia Imperial
+# 💈 Barbearia
 
 ## Sobre o Projeto
 
