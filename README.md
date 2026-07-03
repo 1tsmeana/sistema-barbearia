@@ -6,7 +6,6 @@ Este projeto foi desenvolvido como atividade acadêmica para o curso de Sistemas
 
 O sistema foi criado para auxiliar na gestão de uma barbearia.
 
----
 
 ## Sobre o Sistema
 
@@ -14,7 +13,6 @@ A barbearia é um sistema desktop desenvolvido para automatizar as principais ro
 
 A aplicação permite o cadastro e gerenciamento de clientes, profissionais e serviços, além do controle de agendamentos, atendimentos e pagamentos. O sistema também oferece funcionalidades para aplicação de descontos, emissão de recibos, geração de relatórios e realização de backups do banco de dados.
 
----
 
 ## Funcionalidades
 
@@ -62,7 +60,6 @@ A aplicação permite o cadastro e gerenciamento de clientes, profissionais e se
 * Geração de relatórios gerenciais
 * Backup do banco de dados
 
----
 
 ## Tecnologias Utilizadas
 
@@ -72,7 +69,11 @@ A aplicação permite o cadastro e gerenciamento de clientes, profissionais e se
 * Docker
 * PyInstaller
 
----
 
 ## Como Executar
-O projeto já possui um arquivo executável disponível na pasta do sistema, permitindo a utilização da aplicação sem a necessidade de instalar o Python ou as dependências manualmente.
+O projeto já possui um arquivo executável disponível na pasta "dist", permitindo a utilização da aplicação sem a necessidade de instalar o Python ou as dependências manualmente.
+
+Contas:
+* Administrador: admin@barbearia.com | 123
+* Barbeiro: barbeiro@barbearia.com | 123
+* Recepcionista: recepcao@barbearia.com | 123
